@@ -199,3 +199,6 @@
 "pretixSCAN needs access to your camera to scan tickets. You can grant access in Settings." = "pretixSCAN benötigt Zugriff auf Ihre Kamera, um Tickets zu scannen. Sie können den Zugriff in den Einstellungen erlauben.";
 "Medium Exchange Needed" = "Medientausch notwendig";
 "Ticket already exchanged" = "Ticket bereits in ein Medium umgetauscht";
+"Already Exchanged" = "Tausch bereits erfolgt";
+"This ticket needs to be exchanged, but this isn't possible while offline" = "Ticket muss in ein Medium umgetauscht werden, dies ist jedoch Offline nicht möglich";
+"Reusable medium invalid" = "Wiederverwendbares Medium nicht gültig";
