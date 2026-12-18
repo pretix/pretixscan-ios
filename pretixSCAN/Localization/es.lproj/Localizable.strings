@@ -1,27 +1,27 @@
 
 
 "Configuration" = "Configuración";
-"Connect Device" = "Conectar Dispositivo";
-"Could not create URL" = "No se pudo crear el URL";
+"Connect Device" = "Conectar dispositivo";
+"Could not create URL" = "No se pudo crear la URL";
 "Enter Connection Details" = "Introducir detalles de conexión";
 "About this App" = "Acerca de esta app";
 
 /* Question Type Label */
 "CountryCodeQuestionCell" = "Introducir un país";
-"Sync Mode Switched to Online" = "Modo de sincronizar se ha cambiado al modo conectado";
+"Sync Mode Switched to Online" = "Se ha cambiado al modo en línea";
 "The resource was not found on the server" = "El recurso no se encontró en el servidor";
 "Welcome" = "Te damos la bienvenida";
 
 /* Question Type Label */
 "MultiLineStringQuestionCell" = "Introducir texto";
-"All Contents and Settings were deleted" = "Todo el contento y los ajustes se eliminaron";
+"All Contents and Settings were deleted" = "Se han eliminado todos los contenidos y ajustes";
 
 /* Ticket is already redeemed */
-"Already Redeemed" = "Ya comprobado";
+"Already Redeemed" = "Ya utilizado";
 "Already Scanned" = "Ya escaneado";
-"App Version" = "Versión de App";
-"Automatic Syncing is now disabled" = "Sincronización automatica está desactivada";
-"Automatic Syncing is now enabled" = "Sincronización automatica está activada";
+"App Version" = "Versión de la aplicación";
+"Automatic Syncing is now disabled" = "Se ha desactivado la sincronización automática";
+"Automatic Syncing is now enabled" = "Se ha activado la sincronización automática";
 
 /* Question Type Label */
 "BoolQuestionCell" = "Sí o no";
@@ -29,8 +29,8 @@
 "Canceled" = "Cancelado";
 "Connect" = "Conectar";
 "Continue" = "Continuar";
-"Checked In" = "Comprobado la entra";
-"Check In Unpaid" = "Check-in sin pagar";
+"Checked In" = "Check-in realizado";
+"Check In Unpaid" = "Registrar entrada sin pagar";
 
 /* Question Type Label */
 "DateQuestionCell" = "Introducir una fecha";
@@ -49,15 +49,15 @@
 
 /* Question Type Label */
 "TelQuestionCell" = "Número de teléfono";
-"Force Complete Resync" = "Forzar sincronización completa de nuevo";
+"Force Complete Resync" = "Forzar una nueva sincronización completa";
 
 /* Placeholder is an integer */
 "Found %d Results" = "Se han encontrado %d resultados";
-"Found No Results" = "Se han encontrado ningunos resultados";
-"Found one Result" = "Se ha encontrado un resulto";
-"Found too many results, keep typing" = "Se han encontrado demasiados resultados, continúa teclear";
+"Found No Results" = "No se han encontrado resultados";
+"Found one Result" = "Se ha encontrado un resultado";
+"Found too many results, keep typing" = "Se han encontrado demasiados resultados. Sigue escribiendo";
 "Incomplete Information" = "Información incompleta";
-"Initialization Token already used" = "Token de inicialización ya está usado";
+"Initialization Token already used" = "El token de inicialización ya se ha utilizado";
 "Invalid Ticket" = "Entrada inválida";
 
 /* e.g. Last Sync [12 minutes] ago */
@@ -66,24 +66,24 @@
 
 /* time interval */
 "less than a minute" = "menos de un minuto";
-"Libraries and Licenses" = "Bibliotecas y Licencias";
+"Libraries and Licenses" = "Bibliotecas y licencias";
 "User interface" = "Interfaz de usuario";
 "Play sounds" = "Reproducir sonidos";
-"Use device camera" = "Usar la cámara de dispositivo";
-"ConnectExternalDevice" = "Por favor, pulsa los botones de escaneo de hardware de su dispositivo para escanear";
+"Use device camera" = "Usar la cámara del dispositivo";
+"ConnectExternalDevice" = "Pulsa los botones físicos de escaneo del dispositivo para escanear";
 "Download Orders" = "Descargar pedidos";
 "Loading Search" = "Cargando la búsqueda";
-"Manual Setup" = "Configuración Manual";
+"Manual Setup" = "Configuración manual";
 "MIT License" = "Licencia MIT";
 
 /* Question Type Label */
-"MultipleChoiceQuestionCell" = "Seleccionar todo lo que se aplica";
+"MultipleChoiceQuestionCell" = "Seleccionar todas las opciones que correspondan";
 "No Event" = "Ningún evento";
 "Offline" = "Sin conexión";
 "OK" = "OK";
 
 /* Question Type Label */
-"OneLineStringQuestionCell" = "Introducir Texto";
+"OneLineStringQuestionCell" = "Introducir texto";
 "Online" = "Conectado";
 
 /* Order Paid */
@@ -95,41 +95,41 @@
 
 /* Ticket is Unpaid */
 "Product" = "Producto";
-"Reset Contents and Settings" = "Reiniciar los contenidos y los ajustes";
+"Reset Contents and Settings" = "Restablecer contenidos y ajustes";
 "Search" = "Buscar";
 "Select Event" = "Seleccionar evento";
 "Settings" = "Ajustes";
-"Setup Complete" = "Configuración está completa";
+"Setup Complete" = "Configuración completada";
 
 /* Question Type Label */
 "SingleChoiceQuestionCell" = "Seleccionar uno";
 "Start Scanning" = "Empezar a escanear";
 "Statistics" = "Estadísticas";
-"Sync every few minutes" = "Sincronizar cada pocos minutes";
-"Sync Mode" = "Modo de sincronizar";
-"Sync Mode Switched to Offline" = "Modo de sincronizar se ha cambiado al modo sin conexión";
+"Sync every few minutes" = "Sincronizar cada pocos minutos";
+"Sync Mode" = "Modo de sincronización";
+"Sync Mode Switched to Offline" = "Se ha cambiado al modo sin conexión";
 "Select Check-In List" = "Seleccionar la lista de check-in";
 "Sync Now" = "Sincronizar ahora";
-"Syncing Done " = "Sincronización está terminada ";
+"Syncing Done " = "Sincronización completada ";
 "System URL" = "URL del sistema";
-"The server refused to handle our request" = "El servidor rechazó manejar el pedido";
-"The server returned a non HTTP response" = "El servidor envió una respuesta no HTTP";
+"The server refused to handle our request" = "El servidor rechazó nuestra solicitud";
+"The server returned a non HTTP response" = "El servidor devolvió una respuesta que no es HTTP";
 "The server returned an empty response" = "El servidor envió una respuesta vacía";
-"This feature cannot be used at the moment: " = "Esta característica no se puede usar en este momento ";
-"This is not a ticket, or not a ticket for this event." = "Esto no es una entrada, o no es una entrada para este evento.";
-"Ticket Already Used" = "Entrada ya canjeada";
+"This feature cannot be used at the moment: " = "Esta función no se puede utilizar en este momento: ";
+"This is not a ticket, or not a ticket for this event." = "No es una entrada válida para este evento o no es una entrada.";
+"Ticket Already Used" = "Entrada ya utilizada";
 
 /* Question Type Label */
 "TimeQuestionCell" = "Introducir una hora";
 "Token" = "Token";
-"Total Tickets Sold" = "Total de las entradas vendidas";
-"Currently Attending" = "Asistiendo actualmente";
+"Total Tickets Sold" = "Total de entradas vendidas";
+"Currently Attending" = "Asistentes presentes";
 "Valid" = "Válido";
-"Redeemed" = "Comprobado";
+"Redeemed" = "Utilizado";
 "Valid Ticket" = "Entrada válida";
-"Ambiguous" = "El código de entrada está ambiguo en la lista";
-"You are not authorized to access this resource" = "No autorizar a acceder a este recurso";
-"You can now start scanning" = "Ahora empieza de escanear";
+"Ambiguous" = "El código de entrada es ambiguo en la lista";
+"You are not authorized to access this resource" = "No tienes autorización para acceder a este recurso";
+"You can now start scanning" = "Ya puedes empezar a escanear";
 "Entry" = "Entrada (Check-In)";
 "Exit" = "Salida (Check-Out)";
 
@@ -142,12 +142,12 @@
 
 /* Answer to a Boolean Check In Question */
 "Yes" = "Sí";
-"Offline validation" = "Comprobar sin conexión";
-"Take a photo" = "Tomar una foto";
+"Offline validation" = "Validación sin conexión";
+"Take a photo" = "Hacer una foto";
 "Attention, special ticket!" = "¡Atención, entrada especial!";
 
 /* Invalid time (ticket signature) */
-"Invalid time" = "Entrada ya no está válida";
+"Invalid time" = "Entrada no válida en este momento";
 
 /* Reset Device */
 "Reset Device" = "Restablecer dispositivo";
@@ -158,49 +158,49 @@
 /* Gate */
 "Gate" = "Puerta";
 "Order not approved" = "Pedido no aprobado";
-"I understand that personal data of attendees of my connected events will be stored on this device and I will secure the device properly." = "Comprendo que los datos personales de los asistentes de mis eventos conectados se almacenará en este dispositivo, y aseguraré el dispositivo correctamente.";
-"Instead of scanning a QR code, you can read these details off your screen." = "En vez de escanear un código QR, se puede leer los detalles de la pantalla.";
+"I understand that personal data of attendees of my connected events will be stored on this device and I will secure the device properly." = "Entiendo que los datos personales de los asistentes a mis eventos vinculados se almacenarán en este dispositivo y me comprometo a protegerlo adecuadamente.";
+"Instead of scanning a QR code, you can read these details off your screen." = "En lugar de escanear un código QR, puedes consultar estos datos en la pantalla.";
 
 /* Ticket is Unpaid */
 "Unpaid" = "Sin pagar";
-"Valid Ticket, but needs attention" = "Entrada está válida, pero requiere atención";
-"Exit stored" = "Salida almacenada";
+"Valid Ticket, but needs attention" = "Entrada válida, pero requiere atención";
+"Exit stored" = "Salida registrada";
 
 /* e.g. do not check in unpaid ticket */
 "No" = "No";
-"You are forbidden from accessing this resource" = "Prohibido acceder a este recurso";
+"You are forbidden from accessing this resource" = "No tienes permiso para acceder a este recurso";
 
 /* Question Type Label */
 "NumberQuestionCell" = "Introducir un número";
-"Search will begin after you have typed at least 3 characters." = "La búsqueda empezará después de que has introducido por lo menos 3 caracteres.";
-"The server returned an unkown status code: " = "El servidor envió un código de estatus desconocido ";
-"pretixSCAN is an event entry app that you can use to validate tickets that you sold through pretix." = "pretixSCAN es una app de las entradas de eventos que se puede usar para comprobar las entradas que se vendió por pretix.";
-"This ticket has not been paid for, do you still want to check it in?" = "Esta entrada no ha sido pagada, ¿todavía quieres comprobarla?";
-"This will delete event data from the device and log you out. Do you want to continue?" = "Esto eliminará los datos de evento de este dispositivo y cerrará sesión. ¿Quieres continuar?";
-"To get started, create a new device in the Devices section of your organizer account in the pretix backend. You will then be presented with a configuration QR code to scan." = "Para empezar, crea un dispositivo nuevo en la sección «Dispositivos» de la cuenta de organizador en el back-end de pretix. Se te presentará con código de QR de configuración para escanear.";
-"You need to upload a file here. Please do so from your computer" = "Se debe subir un archivo aquí. Por favor, hazlo desde su ordenador";
+"Search will begin after you have typed at least 3 characters." = "La búsqueda comenzará cuando hayas introducido al menos 3 caracteres.";
+"The server returned an unkown status code: " = "El servidor devolvió un código de estado desconocido: ";
+"pretixSCAN is an event entry app that you can use to validate tickets that you sold through pretix." = "pretixSCAN es una aplicación de control de acceso a eventos que permite validar las entradas vendidas a través de pretix.";
+"This ticket has not been paid for, do you still want to check it in?" = "Esta entrada no se ha pagado. ¿Quieres realizar el check-in de todos modos?";
+"This will delete event data from the device and log you out. Do you want to continue?" = "Se eliminarán los datos del evento de este dispositivo y se cerrará tu sesión. ¿Quieres continuar?";
+"To get started, create a new device in the Devices section of your organizer account in the pretix backend. You will then be presented with a configuration QR code to scan." = "Para empezar, crea un dispositivo en la sección «Dispositivos» de tu cuenta de organizador en el panel de administración de pretix. Se mostrará un código QR de configuración que deberás escanear.";
+"You need to upload a file here. Please do so from your computer" = "Debes subir un archivo aquí. Hazlo desde tu ordenador";
 
 /* Blocked (ticket signature) */
 "Blocked" = "Entrada bloqueada";
 
 /* There are no events to show */
 "There are no events to show" = "No se pudo encontrar ningún evento actual o futuro. Comprueba las fechas y los derechos de acceso de tus eventos. A continuación, desliza rápidamente hacia abajo para actualizar.";
-"In online mode, the app will confirm any check-ins in real-time with the server. In offline mode, the app will work locally and only synchronize it's data with the server every couple of minutes. When working with multiple devices, this can potentially mean that a ticket can be used multiple times. Choose offline mode if you have an unreliable internet connection but can tolerate such situations." = "En el modo conectado, el app confirmará los check-in con el servidor en tiempo real. En el modo sin conexión, el app funcionará localmente y solo sincronizará el dato con el servidor cada pocos minutos. Cuando trabajar con varios dispositivos, puede significar que una entrada puede canjear múltiples veces. Escoge el modo sin conexión si no tienes una conexión fiable al internet, pero puedes aceptar tales situaciones.";
+"In online mode, the app will confirm any check-ins in real-time with the server. In offline mode, the app will work locally and only synchronize it's data with the server every couple of minutes. When working with multiple devices, this can potentially mean that a ticket can be used multiple times. Choose offline mode if you have an unreliable internet connection but can tolerate such situations." = "En el modo en línea, la aplicación confirmará los check-ins con el servidor en tiempo real. En el modo sin conexión, funcionará localmente y solo sincronizará sus datos con el servidor cada pocos minutos. Al utilizar varios dispositivos, esto puede hacer que una entrada se utilice más de una vez. Elige el modo sin conexión si tu conexión a Internet no es fiable y puedes tolerar estas situaciones.";
 
 /* Note for a required boolean question */
-"You have to answer YES to check in" = "Se debe seleccionar SÍ para comprobar la entrada";
-"Could not create Nonce" = "No se pudo crear Nonce";
+"You have to answer YES to check in" = "Debes responder SÍ para realizar el check-in";
+"Could not create Nonce" = "No se pudo crear el nonce";
 "Use front camera" = "Usar la cámara frontal";
 
 "First entry:" = "Primer acceso:";
 "Last entry:" = "Último acceso:";
 "Scanned:" = "Escaneado:";
-"pretixSCAN needs access to your camera to scan tickets. You can grant access in Settings." = "pretixSCAN necesita acceso a su cámara para escanear las entradas. Puede concederle acceso en «Ajustes».";
+"pretixSCAN needs access to your camera to scan tickets. You can grant access in Settings." = "pretixSCAN necesita acceso a tu cámara para escanear entradas. Puedes concederle acceso en «Ajustes».";
 "Camera Access Required" = "Se requiere acceso a la cámara";
 "Medium Exchange Needed" = "Se necesita un cambio de soporte reutilizable";
-"This ticket must be exchanged for a reusable medium. This version of pretixSCAN cannot perform the exchange." = "Esta entrada debe canjearse por una entrada reutilizable. Esta versión de pretixSCAN no permite realizar el canje.";
-"Ticket already exchanged" = "Billete ya canjeado";
+"This ticket must be exchanged for a reusable medium. This version of pretixSCAN cannot perform the exchange." = "Esta entrada debe canjearse por un soporte reutilizable. Esta versión de pretixSCAN no permite realizar el canje.";
+"Ticket already exchanged" = "Entrada ya canjeada";
 "Already Exchanged" = "Ya canjeado";
 "Reusable medium invalid" = "Soporte reutilizable no válido";
 "Reusable medium already exists" = "Ya existe un soporte reutilizable";
-"This ticket needs to be exchanged, but this isn't possible while offline" = "Hay que cambiar este billete, pero no es posible hacerlo sin conexión";
+"This ticket needs to be exchanged, but this isn't possible while offline" = "Esta entrada debe canjearse, pero no es posible hacerlo sin conexión";
