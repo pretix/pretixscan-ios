@@ -202,3 +202,5 @@
 "Already Exchanged" = "Tausch bereits erfolgt";
 "This ticket needs to be exchanged, but this isn't possible while offline" = "Ticket muss in ein Medium umgetauscht werden, dies ist jedoch Offline nicht möglich";
 "Reusable medium invalid" = "Wiederverwendbares Medium nicht gültig";
+"This ticket must be exchanged for a reusable medium. This version of pretixSCAN cannot perform the exchange." = "Dieses Ticket muss in ein wiederverwendbares Medium umgetauscht werden. Diese Version von pretixSCAN kann diesen Tausch nicht durchführen.";
+"Reusable medium already exists" = "Wiederverwendbares Medium existiert bereits";
